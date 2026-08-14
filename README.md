@@ -16,3 +16,5 @@
 
 ## المصادر
 - [MobileNet SSD](https://github.com/chuanqi305/MobileNet-SSD)
+## رابط العمل 
+https://colab.research.google.com/drive/1Uyx4UZB1DlxHuRZM48OKNn2wNhaTMFE8?usp=sharing
